@@ -3,6 +3,10 @@
 A pomodoro timer TUI built with Go and [Charm](https://charm.land/)
 (Bubble Tea, Bubbles, Lip Gloss).
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="pomodoro-charm TUI showing a short break timer, cycle progress dots, and keybindings" width="470">
+</p>
+
 ## Run
 
 ```sh
